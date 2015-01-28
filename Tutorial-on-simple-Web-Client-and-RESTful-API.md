@@ -1,1 +1,0 @@
-Tutorial on simple Web Client and RESTful API
